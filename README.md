@@ -193,6 +193,44 @@ Cieľom bolo sledovať, ako intuitívne dokážu aplikáciu používať mladší
 
 Testovanie ukázalo, že aplikácia je použiteľná aj pre mladších žiakov, ktorí ešte nemajú skúsenosti s bežnými vektorovými editormi. Zároveň sa ukázalo, že funkcie, ktoré sú pre skúsenejšieho používateľa štandardné, nemožno pri mladších žiakoch automaticky považovať za známe. Pri ďalšom návrhu aplikácie a používateľskom testovaní je preto potrebné túto skutočnosť zohľadniť.
 
+## November 2026
+
+V novembri pokračujeme vo vývoji a testovaní aplikácie. Zároveň sa intenzívnejšie venujeme písomnej časti diplomovej práce a spracovaniu teoretických východísk.
+
+Aktuálne sa zameriavame najmä na:
+
+- vyhľadávanie a štúdium odborných a vedeckých článkov,
+- spracovanie teoretickej časti diplomovej práce,
+- analýzu existujúcich riešení vektorových editorov a kolaboratívnych nástrojov,
+- štúdium metodológie Design-Based Research a jej využitia pri vývoji edukačného softvéru,
+- spracovanie poznatkov z jednotlivých testovaní aplikácie,
+- prípravu opisu návrhu, implementácie a architektúry aplikácie,
+- priebežné dopĺňanie bibliografických záznamov a citácií,
+- plánovanie ďalších úprav aplikácie na základe získanej spätnej väzby.
+
+Vývoj softvéru a písanie diplomovej práce naďalej prebiehajú paralelne. Výsledky jednotlivých testovaní postupne spracovávame a využívame pri ďalšom vývoji aplikácie aj pri príprave výskumnej časti diplomovej práce.
+
+### 7. testovanie – 9. 11. 2026
+
+- testovanie v triede 4. ročníka ZŠ,
+- 25 testerov,
+- druhý kontakt žiakov s aplikáciou,
+- testovanie v prirodzenom školskom prostredí,
+- spätná väzba získavaná najmä pozorovaním priebehu vyučovacích hodín,
+- pripravené úlohy zamerané predovšetkým na kolaboratívne kreslenie,
+- testovanie súčasnej práce až 14 používateľov v jednej miestnosti.
+
+Cieľom testovania bolo overiť fungovanie kolaboratívnych funkcií pri väčšom počte súčasne pripojených používateľov. Keďže žiaci už s aplikáciou pracovali počas predchádzajúceho testovania, mohli sme sledovať ich samostatnejšiu prácu a využívanie jednotlivých nástrojov bez potreby opätovného podrobného vysvetľovania.
+
+**Zistené chyby a spätná väzba:**
+
+- pri kolaboratívnom kreslení je potrebné upraviť funkcionalitu CTRL+Z tak, aby používateľ mohol vrátiť iba vlastné vykonané kroky,
+- pri použití nástroja na mazanie nie je dostatočne viditeľné, ktorý používateľ má daný objekt aktuálne označený alebo uzamknutý,
+- objavila sa chyba súvisiaca s uzamknutím objektu, pri ktorej nebolo možné s objektom správne pracovať,
+- chýba funkcionalita CTRL+A na označenie všetkých objektov na kresliacej ploche.
+
+Testovanie umožnilo sledovať správanie aplikácie pri väčšom počte používateľov v jednej miestnosti. Identifikované nedostatky sa týkali predovšetkým správy objektov, ich uzamykania a histórie zmien pri spoločnom kreslení. Získané poznatky budú využité pri ďalšej iterácii vývoja aplikácie podľa metodológie Design-Based Research.
+
 # Aktuálne funkcie aplikácie
 
 Aplikácia v súčasnosti podporuje:
@@ -222,15 +260,6 @@ Aplikácia v súčasnosti podporuje:
 
 Na základe posledných testovaní sú plánované najmä tieto úpravy:
 
-- oprava Undo/Redo pri kolaboratívnom používaní tak, aby používateľ pracoval iba s vlastnou históriou zmien,
-- oprava označovania čiar a ďalších objektov,
-- implementácia nástroja na kreslenie rovnej čiary,
-- výber viacerých objektov naraz,
-- úprava gumy tak, aby bolo možné odstrániť iba časť nakreslenej čiary,
-- rozšírenie možností deformácie objektov,
-- možnosť vypnúť obrys objektu,
-- ďalšie zlepšenie používateľského rozhrania,
-- oprava problémov súvisiacich s rozdielnym správaním webových prehliadačov,
 - ďalšie testovanie aplikácie,
 - analýza výsledkov testovania podľa DBR,
 - zapracovanie výsledkov testovania do diplomovej práce,
@@ -302,11 +331,9 @@ Pri spracovaní teoretickej časti diplomovej práce a pri návrhu metodiky výv
 
 V súčasnosti je vytvorená **funkčná online verzia kolaboratívneho vektorového editora**. Aplikácia umožňuje viacerým používateľom pripojiť sa do spoločnej miestnosti a pracovať na jednej kresbe v reálnom čase.
 
-Aplikácia už prešla viacerými iteráciami testovania. Testovanie prebehlo v dvojiciach aj v reálnom školskom prostredí so žiakmi rôznych vekových skupín. Posledné testovanie prebehlo v triede 4. ročníka ZŠ s 24 žiakmi a bolo zamerané najmä na intuitívnosť ovládania a kolaboratívnu prácu.
+Aplikácia prešla siedmimi etapami testovania v dvojiciach aj v reálnom školskom prostredí. Posledné testovanie prebehlo 9. 11. 2026 v triede 4. ročníka ZŠ s 25 žiakmi. Zamerané bolo predovšetkým na kolaboratívne kreslenie a overenie fungovania aplikácie pri súčasnej práci až 14 používateľov v jednej miestnosti.
 
-Na základe získanej spätnej väzby pokračuje ďalšia iterácia vývoja, ktorej cieľom je odstrániť zostávajúce nedostatky a upraviť aplikáciu podľa potrieb cieľových používateľov.
-
-Súčasne pokračuje písanie diplomovej práce, štúdium vedeckých článkov a spracovanie teoretických východísk, najmä v oblasti edukačného softvéru a metodológie Design-Based Research.
+Na základe získanej spätnej väzby pokračujeme v úpravách kolaboratívnych funkcií, správy objektov a histórie zmien. Súčasne sa venujeme písaniu diplomovej práce, štúdiu vedeckých článkov a spracovaniu výsledkov testovaní podľa metodológie Design-Based Research.
 
 ## Súbory v repozitári
 
