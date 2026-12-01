@@ -263,7 +263,6 @@ Na základe posledných testovaní sú plánované najmä tieto úpravy:
 - ďalšie testovanie aplikácie,
 - analýza výsledkov testovania podľa DBR,
 - zapracovanie výsledkov testovania do diplomovej práce,
-- pokračovanie v štúdiu vedeckých článkov,
 - dokončenie písomnej časti diplomovej práce.
 
 # Architektúra aplikácie
@@ -283,37 +282,29 @@ Pri spracovaní teoretickej časti diplomovej práce a pri návrhu metodiky výv
 ## Design-Based Research
 
 - **Armstrong, M., Dopp, C., Welsh, J. – Design-Based Research (2020)**  
-  Kapitola z publikácie *The Students' Guide to Learning Design and Research*. Zdroj používame najmä na základné vysvetlenie metodológie Design-Based Research a jej využitia pri návrhu a postupnom overovaní riešenia.  
+  Zdroj používame najmä na základné vysvetlenie metodológie Design-Based Research a jej využitia pri návrhu a postupnom overovaní riešenia.  
   [https://edtechbooks.org/studentguide/design-based_research](https://edtechbooks.org/studentguide/design-based_research)
 
 - **Barab, S. A., Squire, K. – Design-Based Research: Putting a Stake in the Ground (2004)**  
   Článok sa venuje charakteristike Design-Based Research a jeho využitiu pri výskume vzdelávacích riešení v reálnom prostredí.  
   [https://www.researchgate.net/publication/213801788_Design-Based_Research_Putting_a_Stake_in_the_Ground](https://www.researchgate.net/publication/213801788_Design-Based_Research_Putting_a_Stake_in_the_Ground)
 
-- **Sousa, L., Pedro, L., Santos, C. – An Introduction to Design-Based Research in TEL**  
-  Zdroj sa venuje využitiu Design-Based Research v oblasti Technology Enhanced Learning a jednotlivým fázam tejto metodológie.  
-  [https://ea-tel.eu/detel-book/chapter/methodologies/design-based-research/](https://ea-tel.eu/detel-book/chapter/methodologies/design-based-research/)
-
 - **The Design-Based Research Collective – Design-Based Research: An Emerging Paradigm for Educational Inquiry (2003)**  
-  Jeden zo základných zdrojov metodológie Design-Based Research. Článok opisuje prepojenie návrhu vzdelávacieho riešenia, jeho skúmania a postupného upravovania na základe získaných výsledkov.  
+   Článok opisuje prepojenie návrhu vzdelávacieho riešenia, jeho skúmania a postupného upravovania na základe získaných výsledkov.  
   [https://www.researchgate.net/publication/258028835_Design-Based_Research_An_Emerging_Paradigm_for_Educational_Inquiry](https://www.researchgate.net/publication/258028835_Design-Based_Research_An_Emerging_Paradigm_for_Educational_Inquiry)
-
-- **Wang, F., Hannafin, M. J. – Design-Based Research and Technology-Enhanced Learning Environments (2005)**  
-  Článok sa venuje využitiu Design-Based Research pri návrhu technologicky podporovaných vzdelávacích prostredí. Tento zdroj je pre našu prácu dôležitý najmä kvôli prepojeniu návrhu softvéru, jeho testovania v reálnom prostredí a následných iteratívnych úprav.  
-  [https://www.researchgate.net/publication/225626676_Design-based_research_and_technology-enhanced_learning_environments](https://www.researchgate.net/publication/225626676_Design-based_research_and_technology-enhanced_learning_environments)
 
 ## Edukačný softvér a používateľské rozhranie
 
 - **Sim, G., MacFarlane, S., Read, J. – All Work and No Play: Measuring Fun, Usability, and Learning in Software for Children (2006)**  
-  Článok skúma použiteľnosť, zábavnosť a efekt učenia pri edukačnom softvéri určenom deťom. Používame ho najmä pri spracovaní vlastností edukačného softvéru a jeho používateľského testovania.  
+  Článok skúma použiteľnosť, zábavnosť a efekt učenia pri edukačnom softvéri určenom deťom. 
   [https://www.tlu.ee/~kpata/haridustehnoloogiaTLU/funusability.pdf](https://www.tlu.ee/~kpata/haridustehnoloogiaTLU/funusability.pdf)
 
 - **Taibah, M. A. – Usability Survey of Educational Software Used by Children at Schools (2016)**  
-  Zdroj sa zaoberá použiteľnosťou edukačného softvéru v školskom prostredí a špecifikami detských používateľov. V našej práci ho využívame najmä pri opise edukačného softvéru, používateľského rozhrania a potreby testovania aplikácie na cieľovej skupine.  
+  Zdroj sa zaoberá použiteľnosťou edukačného softvéru v školskom prostredí a špecifikami detských používateľov.
   [https://journals.gmu.edu/jmgr/article/view/530](https://journals.gmu.edu/jmgr/article/view/530)
 
 - **Mayer, R. E., Moreno, R. – Nine Ways to Reduce Cognitive Load in Multimedia Learning (2003)**  
-  Článok sa venuje kognitívnej záťaži pri multimediálnom učení. V našej práci ho využívame najmä pri návrhu jednoduchého a zrozumiteľného používateľského rozhrania, ktoré používateľa zbytočne nezaťažuje nadbytočnými prvkami.  
+  Článok sa venuje kognitívnej záťaži pri multimediálnom učení. 
   [https://www.researchgate.net/publication/253772914_Nine_Ways_to_Reduce_Cognitive_Load_in_Multimedia_Learning](https://www.researchgate.net/publication/253772914_Nine_Ways_to_Reduce_Cognitive_Load_in_Multimedia_Learning)
 
 
@@ -323,20 +314,4 @@ Pri spracovaní teoretickej časti diplomovej práce a pri návrhu metodiky výv
 - [Písomná časť diplomovej práce](diplomovka-1.pdf)
 - [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
 - [Aktuálna verzia aplikácie](vector_editor.zip)
-- [Zdrojové kódy aplikácie](DOPLNIŤ_ODKAZ)
-- [Použité knižnice a technológie](DOPLNIŤ_ODKAZ)
-- [Materiály k testovaniu](DOPLNIŤ_ODKAZ)
-
-## Aktuálny stav projektu
-
-V súčasnosti je vytvorená **funkčná online verzia kolaboratívneho vektorového editora**. Aplikácia umožňuje viacerým používateľom pripojiť sa do spoločnej miestnosti a pracovať na jednej kresbe v reálnom čase.
-
-Aplikácia prešla siedmimi etapami testovania v dvojiciach aj v reálnom školskom prostredí. Posledné testovanie prebehlo 9. 11. 2026 v triede 4. ročníka ZŠ s 25 žiakmi. Zamerané bolo predovšetkým na kolaboratívne kreslenie a overenie fungovania aplikácie pri súčasnej práci až 14 používateľov v jednej miestnosti.
-
-Na základe získanej spätnej väzby pokračujeme v úpravách kolaboratívnych funkcií, správy objektov a histórie zmien. Súčasne sa venujeme písaniu diplomovej práce, štúdiu vedeckých článkov a spracovaniu výsledkov testovaní podľa metodológie Design-Based Research.
-
-## Súbory v repozitári
-
-- [Písomná časť diplomovej práce](diplomovka-1.pdf)
-- [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
-- [Aktuálna verzia aplikácie](vector_editor.zip)
+- [Ukážka aplikácie (video)](ukazka.mp4)
