@@ -311,7 +311,7 @@ Pri spracovaní teoretickej časti diplomovej práce a pri návrhu metodiky výv
 # Materiály
 
 - [Spustiteľná online verzia aplikácie](https://online-vektorovy-editor.vercel.app/)
-- [Písomná časť diplomovej práce](diplomovka-1.pdf)
+- [Písomná časť diplomovej práce](DP_Benovicsova_04.12.2026.pdf)
 - [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
 - [Aktuálna verzia aplikácie](vector_editor.zip)
 - [Ukážka aplikácie (video)](ukazka.mp4)
