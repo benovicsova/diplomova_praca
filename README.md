@@ -1,3 +1,14 @@
+# Materiály
+
+- [Spustiteľná online verzia aplikácie](https://online-vektorovy-editor.vercel.app/)
+- [Písomná časť diplomovej práce](DP_Benovicsova_04.12.2026.pdf)
+- [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
+- [Aktuálna verzia aplikácie ako zip](vector_editor.zip)
+- [Odkaz na GitHub repozitár s aktuálnou verziou aplikácie](https://github.com/benovicsova/vector-editor)
+- [Ukážka aplikácie (video)](ukazka.mp4)
+
+
+
 # Online vektorový editor
 
 **Autor:** Lucia Benovicsová  
@@ -307,11 +318,3 @@ Pri spracovaní teoretickej časti diplomovej práce a pri návrhu metodiky výv
   Článok sa venuje kognitívnej záťaži pri multimediálnom učení. 
   [https://www.researchgate.net/publication/253772914_Nine_Ways_to_Reduce_Cognitive_Load_in_Multimedia_Learning](https://www.researchgate.net/publication/253772914_Nine_Ways_to_Reduce_Cognitive_Load_in_Multimedia_Learning)
 
-
-# Materiály
-
-- [Spustiteľná online verzia aplikácie](https://online-vektorovy-editor.vercel.app/)
-- [Písomná časť diplomovej práce](DP_Benovicsova_04.12.2026.pdf)
-- [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
-- [Aktuálna verzia aplikácie](vector_editor.zip)
-- [Ukážka aplikácie (video)](ukazka.mp4)
