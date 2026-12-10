@@ -1,9 +1,9 @@
 # Materiály
 
 - [Spustiteľná online verzia aplikácie](https://online-vektorovy-editor.vercel.app/)
-- [Písomná časť diplomovej práce](DP_Benovicsova_04.12.2026.pdf)
+- [Písomná časť diplomovej práce](DP_Benovicsova_09.12..pdf)
 - [Prezentácia pokroku](ONLINE%20VEKTOROV%C3%9D%20EDITOR.pptx)
-- [Aktuálna verzia aplikácie ako zip](vector_editor.zip)
+- [Aktuálna verzia aplikácie ako zip](vector-editor.zip)
 - [Odkaz na GitHub repozitár s aktuálnou verziou aplikácie](https://github.com/benovicsova/vector-editor)
 - [Ukážka aplikácie (video)](ukazka.mp4)
 
